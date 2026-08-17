@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌈 MoodDiary — Decentralized Mood Diary DApp
 
 MoodDiary is a simple decentralized application (DApp) built on the Ethereum blockchain. It allows users to connect their MetaMask wallet, store a mood/message on a Solidity smart contract, and retrieve the stored mood directly from the blockchain.
@@ -428,3 +429,7 @@ If you found this project useful, consider giving the repository a ⭐ on GitHub
 ## 📄 License
 
 This project is licensed under the MIT License.
+=======
+# MoodChain-Decentralized-Mood-Diary-dApp
+A decentralized mood diary that enables users to store and retrieve mood records on-chain using Ethereum smart contracts.
+>>>>>>> 4f309fd2144c00b74298f484b97ffc45b41f0d95
