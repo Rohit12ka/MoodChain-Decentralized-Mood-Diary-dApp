@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# 🌈 MoodDiary — Decentralized Mood Diary DApp
+# 🌈 Diary — Decentralized Mood Diary DApp
 
 MoodDiary is a simple decentralized application (DApp) built on the Ethereum blockchain. It allows users to connect their MetaMask wallet, store a mood/message on a Solidity smart contract, and retrieve the stored mood directly from the blockchain.
 
