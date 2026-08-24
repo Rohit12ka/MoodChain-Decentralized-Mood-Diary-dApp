@@ -2,7 +2,7 @@
 pragma solidity ^0.8.19;
 
 contract MoodDiary {
-    string mood;
+    string  mood;
 
     function setMood(string memory _mood) public {
         mood = _mood;
